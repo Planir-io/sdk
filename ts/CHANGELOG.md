@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.0-beta.13](https://github.com/Planir-io/sdk/compare/ts-v1.0.0-beta.12...ts-v1.0.0-beta.13) (2026-12-07)
+
+
+### Features
+
+* sync contracts (OpenAPI additive, Process unchanged) ([890cfd0](https://github.com/Planir-io/sdk/commit/890cfd01b5f00a6c2040cfac6eeb46683c399b68))
+* sync contracts (OpenAPI additive, Process unchanged) ([716a9fa](https://github.com/Planir-io/sdk/commit/716a9fa8c0473e284f16294c5dc77cd4d2eb35bb))
+* sync published contract + regenerate SDKs ([9b38163](https://github.com/Planir-io/sdk/commit/9b38163c590fd8655bba5bb7efc52d313b72a116))
+
 ## [1.0.0-beta.12](https://github.com/Planir-io/sdk/compare/ts-v1.0.0-beta.11...ts-v1.0.0-beta.12) (2026-11-19)
 
 
