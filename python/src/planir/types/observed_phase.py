@@ -4,7 +4,15 @@ import typing
 
 ObservedPhase = typing.Union[
     typing.Literal[
-        "provisioning", "unschedulable", "running", "stopping", "stopped", "error", "destroying", "destroyed"
+        "provisioning",
+        "unschedulable",
+        "running",
+        "stopping",
+        "stopped",
+        "error",
+        "destroying",
+        "destroyed",
+        "unreachable",
     ],
     typing.Any,
 ]
