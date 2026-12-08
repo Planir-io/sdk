@@ -1,0 +1,10 @@
+# Monthly, one grouped PR; a release must be 7 days old before it is proposed.
+# Every workflow here runs on GitHub-hosted runners, so Dependabot PRs never reach the shared box.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
+    groups:
+      actions: { patterns: ["*"] }
