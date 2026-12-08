@@ -31,7 +31,7 @@ jobs:
       ts_tag: ${{ steps.release.outputs['ts--tag_name'] }}
       python_tag: ${{ steps.release.outputs['python--tag_name'] }}
     steps:
-      - uses: googleapis/release-please-action@v4
+      - uses: googleapis/release-please-action@5c625bfb5d1ff62eadeeb3772007f7f66fdcf071 # v4.4.1
         id: release
         with:
           config-file: release-please-config.json
@@ -48,12 +48,12 @@ jobs:
       run:
         working-directory: ts
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       # NO registry-url on purpose: setup-node's registry-url writes a token .npmrc with a
       # placeholder NODE_AUTH_TOKEN, and npm silently falls back to it when the OIDC
       # exchange fails — masking the real error as a 404. With no auth config at all,
       # OIDC trusted publishing is the ONLY auth path and failures surface as ENEEDAUTH.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
       - name: Update npm (trusted publishing needs >= 11.5.1)
@@ -81,8 +81,8 @@ jobs:
       run:
         working-directory: python
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
       - name: Build sdist + wheel
@@ -90,6 +90,6 @@ jobs:
           python -m pip install build
           python -m build
       # PyPI treats PEP 440 prerelease versions correctly on its own — no dist-tag needed.
-      - uses: pypa/gh-action-pypi-publish@release/v1
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
         with:
           packages-dir: python/dist
