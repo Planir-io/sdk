@@ -3,21 +3,17 @@
   "include-component-in-tag": true,
   "tag-separator": "-",
   "separate-pull-requests": false,
+  "bump-minor-pre-major": true,
+  "release-as": "0.2.0",
   "packages": {
     "ts": {
       "release-type": "node",
-      "component": "ts",
-      "versioning": "prerelease",
-      "prerelease": true,
-      "prerelease-type": "beta"
+      "component": "ts"
     },
     "python": {
       "release-type": "python",
       "component": "python",
-      "package-name": "planir",
-      "versioning": "prerelease",
-      "prerelease": true,
-      "prerelease-type": "beta"
+      "package-name": "planir"
     }
   }
 }
