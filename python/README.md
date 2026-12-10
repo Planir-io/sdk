@@ -9,6 +9,11 @@ microVM runtimes with a stable public URL per runtime. Sync and async clients.
 pip install planir
 ```
 
+## Versioning
+
+Pre-1.0: a minor release (0.N to 0.N+1) may break the API. Pin `planir~=0.N.0` to take patches
+only.
+
 ## Usage
 
 ```python
