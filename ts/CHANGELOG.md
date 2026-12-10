@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.0](https://github.com/Planir-io/sdk/compare/ts-v1.0.0-beta.13...ts-v0.2.0) (2026-12-10)
+
+
+### Bug Fixes
+
+* `npm install planir` and `pip install planir` get the SDK, not the 0.0.1 name placeholder ([523da91](https://github.com/Planir-io/sdk/commit/523da919021d2275aec6c1480cc48fe512c41302))
+* `npm install planir` and `pip install planir` get the SDK, not the 0.0.1 placeholder ([d809c31](https://github.com/Planir-io/sdk/commit/d809c311bef7591a048963cbfae293f539a9539d))
+
 ## [1.0.0-beta.13](https://github.com/Planir-io/sdk/compare/ts-v1.0.0-beta.12...ts-v1.0.0-beta.13) (2026-12-07)
 
 
