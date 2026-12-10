@@ -80,6 +80,10 @@ jobs:
 
   build-python:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # The declared minimum (requires-python) and the current version.
+        python-version: ["3.10", "3.12"]
     defaults:
       run:
         working-directory: python
@@ -87,9 +91,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - run: pip install -e .
       - name: Verify compatibility with the released E2B SDK
+        # e2b 2.63.0 itself requires Python 3.11+.
+        if: matrix.python-version == '3.12'
         run: pip install 'e2b==2.63.0'
       - run: python -m unittest discover -s tests -v
       - name: Import smoke test
