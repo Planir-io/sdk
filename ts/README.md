@@ -11,6 +11,11 @@ Requires Node.js 20 or newer.
 npm install planir
 ```
 
+## Versioning
+
+Pre-1.0: a minor release (0.N to 0.N+1) may break the API. npm's default caret range on a 0.x
+version takes patches only.
+
 ## Usage
 
 ```ts
