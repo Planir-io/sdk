@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/Planir-io/sdk/compare/python-v0.2.0...python-v0.2.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* the Python SDK installs on Python 3.10 again ([3ea47fb](https://github.com/Planir-io/sdk/commit/3ea47fb231a83bb0e34fb7df4c3ffdf322be8c61))
+* the Python SDK installs on Python 3.10 again ([3d46674](https://github.com/Planir-io/sdk/commit/3d46674281ab3c2c4940604b12929a8e3daf9b23)), closes [#59](https://github.com/Planir-io/sdk/issues/59)
+
 ## [0.2.0](https://github.com/Planir-io/sdk/compare/python-v1.0.0-beta.13...python-v0.2.0) (2026-12-10)
 
 
