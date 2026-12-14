@@ -4,7 +4,7 @@
  * The customer egress posture. Absent = the package Internet default.
  */
 export interface NetworkSpec {
-    /** Customer allowlist, intersected with the package Internet floor shown by GET /v1/team. Entries are IPv4 CIDRs or domain patterns. A `*.domain` wildcard matches one label such as `api.domain`, not the apex or `deep.api.domain`. Domain rules follow DNS resolution — the documented industry limitation. */
+    /** Customer allowlist, intersected with the package Internet floor shown by GET /v1/team. Entries are IPv4 CIDRs or domain patterns. A `*.domain` wildcard matches one label such as `api.domain`, not the apex or `deep.api.domain`. Domain rules follow DNS resolution — the documented industry limitation. No posture opens outbound TCP port 25 (SMTP): send mail through a provider's submission port (465 or 587). */
     allowOut?: string[] | undefined;
     /** Destinations denied even when allowed (deny wins). IPv4 CIDRs ONLY — no platform on this substrate class denies by domain; use allowOut to constrain by domain. Alone (no allowOut): the package default minus these ranges. */
     denyOut?: string[] | undefined;

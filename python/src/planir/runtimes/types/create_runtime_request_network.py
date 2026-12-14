@@ -19,7 +19,7 @@ class CreateRuntimeRequestNetwork(UniversalBaseModel):
         pydantic.Field(
             alias="allowOut",
             default=None,
-            description="Customer allowlist, intersected with the package Internet floor shown by GET /v1/team. Entries are IPv4 CIDRs or domain patterns. A `*.domain` wildcard matches one label such as `api.domain`, not the apex or `deep.api.domain`. Domain rules follow DNS resolution — the documented industry limitation.",
+            description="Customer allowlist, intersected with the package Internet floor shown by GET /v1/team. Entries are IPv4 CIDRs or domain patterns. A `*.domain` wildcard matches one label such as `api.domain`, not the apex or `deep.api.domain`. Domain rules follow DNS resolution — the documented industry limitation. No posture opens outbound TCP port 25 (SMTP): send mail through a provider's submission port (465 or 587).",
         ),
     ]
     deny_out: typing_extensions.Annotated[
