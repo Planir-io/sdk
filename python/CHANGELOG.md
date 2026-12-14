@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/Planir-io/sdk/compare/python-v0.2.1...python-v0.2.2) (2026-12-14)
+
+
+### Features
+
+* sync published contract + regenerate SDKs ([#69](https://github.com/Planir-io/sdk/issues/69)) ([05445c6](https://github.com/Planir-io/sdk/commit/05445c650016a34b1f8fbe42696c3a9f4bed6b6b))
+
 ## [0.2.1](https://github.com/Planir-io/sdk/compare/python-v0.2.0...python-v0.2.1) (2026-12-10)
 
 
