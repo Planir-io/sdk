@@ -17,8 +17,6 @@
   extends: ['config:recommended'],
 
   minimumReleaseAge: '7 days',
-  // A release with no publish date is proposed at once, with a warning, never held forever.
-  minimumReleaseAgeBehaviour: 'timestamp-optional',
   automerge: true,
   // Renovate merges by itself once CI is green: main has no required checks, so GitHub's
   // auto-merge would not wait for CI.
