@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.3](https://github.com/Planir-io/sdk/compare/python-v0.2.2...python-v0.2.3) (2026-12-14)
+
+
+### Features
+
+* sync contracts (OpenAPI additive, Process unchanged) ([4d38a43](https://github.com/Planir-io/sdk/commit/4d38a4388133f255c34938bfa73a0df6a40d1e4e))
+* sync published contract + regenerate SDKs ([e5c6fbc](https://github.com/Planir-io/sdk/commit/e5c6fbcca52a934fe1e44319572e4f622728d5eb))
+
 ## [0.2.2](https://github.com/Planir-io/sdk/compare/python-v0.2.1...python-v0.2.2) (2026-12-14)
 
 
