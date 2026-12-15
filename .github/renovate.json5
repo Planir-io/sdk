@@ -25,6 +25,12 @@
   rebaseWhen: 'conflicted',
   lockFileMaintenance: {
     enabled: true,
+    // A lock file refresh has no release date, so Renovate's 7-day wait would hold it forever
+    // (Renovate skips that wait for a refresh only under the experimental
+    // minimumReleaseAgePackageManagerSync). npm 10 (Node 22) has no age setting, so the refresh
+    // takes releases of any age, and a person merges it.
+    minimumReleaseAge: null,
+    automerge: false,
   },
 
   packageRules: [
