@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/Planir-io/sdk/compare/ts-v0.2.2...ts-v0.2.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @bufbuild/protobuf to v2.17.0 ([#79](https://github.com/Planir-io/sdk/issues/79)) ([73633b8](https://github.com/Planir-io/sdk/commit/73633b8b30343fb392b4f93104affb260d14616f))
+
 ## [0.2.2](https://github.com/Planir-io/sdk/compare/ts-v0.2.1...ts-v0.2.2) (2026-12-14)
 
 
