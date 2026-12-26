@@ -16,7 +16,7 @@ dependencies = [
     "pydantic>=2.0",
     "protobuf>=7.35.1,<8",
     # Connect 0.12 imports the WKT module layout supplied by protobuf-py 0.6.
-    "protobuf-py>=0.6.0,<0.7",
+    "protobuf-py>=0.7,<0.8",
     # 0.11 is the last pyqwest that supports Python 3.10; 0.12 needs 3.11.
     "pyqwest>=0.11.0,<0.13",
     "typing_extensions>=4.0",
